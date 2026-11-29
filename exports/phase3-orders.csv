@@ -141,3 +141,4 @@ id,candidate_id,order_key,signal_date,exec_date,side,target_weight,status,reason
 141,tsmom_NVDA,tsmom_NVDA|2026-11-27|rebalance,2026-11-25,2026-11-27,none,0.0,skipped,below_min_notional
 142,zscore_reversion_META,zscore_reversion_META|2026-11-27|rebalance,2026-11-25,2026-11-27,none,1.0,skipped,below_min_notional
 138,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-11-28|rebalance,2026-11-26,2026-11-28,none,0.0,skipped,below_min_notional
+143,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-11-29|rebalance,2026-11-28,2026-11-29,none,0.0,skipped,below_min_notional
