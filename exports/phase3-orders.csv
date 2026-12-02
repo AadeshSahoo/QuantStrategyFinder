@@ -148,3 +148,12 @@ id,candidate_id,order_key,signal_date,exec_date,side,target_weight,status,reason
 148,tsmom_NVDA,tsmom_NVDA|2026-11-30|rebalance,2026-11-27,2026-11-30,none,0.0,skipped,below_min_notional
 149,zscore_reversion_META,zscore_reversion_META|2026-11-30|rebalance,2026-11-27,2026-11-30,sell,0.0,filled,
 145,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-01|rebalance,2026-11-30,2026-12-01,none,0.0,skipped,below_min_notional
+151,bollinger_reversion_AMZN,bollinger_reversion_AMZN|2026-12-01|rebalance,2026-11-30,2026-12-01,none,0.0,skipped,below_min_notional
+153,dual_sma_SHY,dual_sma_SHY|2026-12-01|rebalance,2026-11-30,2026-12-01,none,1.0,skipped,below_min_notional
+155,tsmom_NVDA,tsmom_NVDA|2026-12-01|rebalance,2026-11-30,2026-12-01,none,0.0,skipped,below_min_notional
+157,zscore_reversion_META,zscore_reversion_META|2026-12-01|rebalance,2026-11-30,2026-12-01,none,0.0,skipped,below_min_notional
+150,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-02|rebalance,2026-12-01,2026-12-02,none,0.0,skipped,below_min_notional
+152,bollinger_reversion_AMZN,bollinger_reversion_AMZN|2026-12-02|rebalance,2026-12-01,2026-12-02,none,0.0,skipped,below_min_notional
+154,dual_sma_SHY,dual_sma_SHY|2026-12-02|rebalance,2026-12-01,2026-12-02,none,1.0,skipped,below_min_notional
+156,tsmom_NVDA,tsmom_NVDA|2026-12-02|rebalance,2026-12-01,2026-12-02,none,0.0,skipped,below_min_notional
+158,zscore_reversion_META,zscore_reversion_META|2026-12-02|rebalance,2026-12-01,2026-12-02,none,0.0,skipped,below_min_notional
