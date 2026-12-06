@@ -7,7 +7,7 @@
 - Registered at: 2026-10-22T02:59:17.564177+00:00
 - Forward start: **2026-10-22** (after Phase 2 OOS consumption)
 - Candidates registered: **5**
-- Latest job: id=54 status=`completed` finished=2026-12-05T20:23:21.154234+00:00
+- Latest job: id=55 status=`completed` finished=2026-12-06T20:24:43.952288+00:00
 
 ## Integrity
 
@@ -28,7 +28,7 @@
 
 | Candidate | Symbol | Days | Fills | Total return | vs BAH | Status |
 |---|---|---:|---:|---:|---:|---|
-| atr_breakout_ETH-USD | ETH-USD | 45 | 2 | -9.96% | N/A | `INSUFFICIENT_EVIDENCE` |
+| atr_breakout_ETH-USD | ETH-USD | 46 | 2 | -9.96% | N/A | `INSUFFICIENT_EVIDENCE` |
 | bollinger_reversion_AMZN | AMZN | 31 | 2 | 16.47% | N/A | `INSUFFICIENT_EVIDENCE` |
 | dual_sma_SHY | SHY | 31 | 1 | -0.32% | N/A | `INSUFFICIENT_EVIDENCE` |
 | tsmom_NVDA | NVDA | 31 | 4 | -8.32% | N/A | `INSUFFICIENT_EVIDENCE` |

@@ -168,3 +168,4 @@ id,candidate_id,order_key,signal_date,exec_date,side,target_weight,status,reason
 168,tsmom_NVDA,tsmom_NVDA|2026-12-04|rebalance,2026-12-03,2026-12-04,none,0.0,skipped,below_min_notional
 169,zscore_reversion_META,zscore_reversion_META|2026-12-04|rebalance,2026-12-03,2026-12-04,none,0.0,skipped,below_min_notional
 165,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-05|rebalance,2026-12-03,2026-12-05,none,0.0,skipped,below_min_notional
+170,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-06|rebalance,2026-12-05,2026-12-06,none,0.0,skipped,below_min_notional
