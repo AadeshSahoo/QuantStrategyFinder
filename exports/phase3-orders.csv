@@ -190,3 +190,8 @@ id,candidate_id,order_key,signal_date,exec_date,side,target_weight,status,reason
 190,tsmom_NVDA,tsmom_NVDA|2026-12-10|rebalance,2026-12-09,2026-12-10,none,0.0,skipped,below_min_notional
 191,zscore_reversion_META,zscore_reversion_META|2026-12-10|rebalance,2026-12-09,2026-12-10,none,0.0,skipped,below_min_notional
 187,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-11|rebalance,2026-12-10,2026-12-11,none,0.0,skipped,below_min_notional
+193,bollinger_reversion_AMZN,bollinger_reversion_AMZN|2026-12-11|rebalance,2026-12-10,2026-12-11,none,0.0,skipped,below_min_notional
+194,dual_sma_SHY,dual_sma_SHY|2026-12-11|rebalance,2026-12-10,2026-12-11,none,1.0,skipped,below_min_notional
+195,tsmom_NVDA,tsmom_NVDA|2026-12-11|rebalance,2026-12-10,2026-12-11,none,0.0,skipped,below_min_notional
+196,zscore_reversion_META,zscore_reversion_META|2026-12-11|rebalance,2026-12-10,2026-12-11,none,0.0,skipped,below_min_notional
+192,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-12|rebalance,2026-12-11,2026-12-12,none,0.0,skipped,below_min_notional
