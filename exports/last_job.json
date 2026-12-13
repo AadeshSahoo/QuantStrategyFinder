@@ -8,8 +8,8 @@
       "new_sessions_processed": 52,
       "fills": 0,
       "cost_notes": "crypto: commission_pct=0.001, spread_bps=5.0, slippage_bps=10.0, min_notional=5.0",
-      "data_end": "2026-12-12",
-      "data_hash": "8692b7f2746d8392912d999e33e1ed98f8d8ab873ccc337737dcf480930a8a8a"
+      "data_end": "2026-12-13",
+      "data_hash": "41cb81d6914edf80a38bcefbf43a9f47ddb70f0fd167166f3201a1c71ef807fb"
     },
     {
       "candidate_id": "bollinger_reversion_AMZN",
@@ -27,7 +27,7 @@
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
       "data_end": "2026-12-11",
-      "data_hash": "5943e483ddb952bdb0c73d305378d017b38389fd953ff2d939e267ff21e94605"
+      "data_hash": "c05f78965d8e5e288495066b86b93ece10b8ae8bad4c4f6fab343d69ac7ccf52"
     },
     {
       "candidate_id": "tsmom_NVDA",
@@ -36,7 +36,7 @@
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
       "data_end": "2026-12-11",
-      "data_hash": "a262e13e39f828be09ffeda73a9e318b4302f7126b52973ef2dde7fe5660e129"
+      "data_hash": "8bd033dad4df39eeaff79ca02f577f206748125b5eeff89e9361b367aa07f209"
     },
     {
       "candidate_id": "zscore_reversion_META",
@@ -45,7 +45,7 @@
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
       "data_end": "2026-12-11",
-      "data_hash": "ae3e6cb8a84945095643e29d65cd8782a407bb6d518440c78290f0470ca5b5d1"
+      "data_hash": "7afafac3180917947083c38a6bede53b64e6aafbbbbcf756fbe2ba6bffedc548"
     }
   ],
   "warnings": [],
@@ -58,7 +58,7 @@
     "forward_start_date": "2026-10-22",
     "message": "No candidate is labeled STATISTICALLY VALIDATED on this forward sample. "
   },
-  "job_id": 60,
+  "job_id": 61,
   "db_path": "data/phase3/paper_trading.sqlite",
   "scheduler_note": "Paper job completed. Durable ledger lives on git branch `phase3-ledger`. Official ACTIVE forward testing requires the CI schedule (.github/workflows/phase3-paper.yml or .depot/workflows/phase3-paper.yml) to run on a connected provider \u2014 see docs/phase3-scheduler.md and /cursor/stores/self/docs/phase3-activation.md."
 }
