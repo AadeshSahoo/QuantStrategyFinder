@@ -196,3 +196,4 @@ id,candidate_id,order_key,signal_date,exec_date,side,target_weight,status,reason
 196,zscore_reversion_META,zscore_reversion_META|2026-12-11|rebalance,2026-12-10,2026-12-11,none,0.0,skipped,below_min_notional
 192,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-12|rebalance,2026-12-11,2026-12-12,none,0.0,skipped,below_min_notional
 197,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-13|rebalance,2026-12-11,2026-12-13,none,0.0,skipped,below_min_notional
+198,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-14|rebalance,2026-12-12,2026-12-14,none,0.0,skipped,below_min_notional
