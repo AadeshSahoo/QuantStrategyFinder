@@ -7,7 +7,7 @@
 - Registered at: 2026-10-22T02:59:17.564177+00:00
 - Forward start: **2026-10-22** (after Phase 2 OOS consumption)
 - Candidates registered: **5**
-- Latest job: id=67 status=`completed` finished=2026-12-19T00:54:37.209247+00:00
+- Latest job: id=68 status=`completed` finished=2026-12-19T16:57:46.022862+00:00
 
 ## Integrity
 
