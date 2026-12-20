@@ -222,3 +222,4 @@ id,candidate_id,order_key,signal_date,exec_date,side,target_weight,status,reason
 221,tsmom_NVDA,tsmom_NVDA|2026-12-18|rebalance,2026-12-17,2026-12-18,none,0.0,skipped,below_min_notional
 223,zscore_reversion_META,zscore_reversion_META|2026-12-18|rebalance,2026-12-17,2026-12-18,none,0.0,skipped,below_min_notional
 215,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-19|rebalance,2026-12-17,2026-12-19,none,0.0,skipped,below_min_notional
+224,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-20|rebalance,2026-12-19,2026-12-20,none,0.0,skipped,below_min_notional
