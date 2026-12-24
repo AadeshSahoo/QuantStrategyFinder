@@ -7,7 +7,7 @@
 - Registered at: 2026-10-22T02:59:17.564177+00:00
 - Forward start: **2026-10-22** (after Phase 2 OOS consumption)
 - Candidates registered: **5**
-- Latest job: id=71 status=`completed` finished=2026-12-23T01:47:22.915042+00:00
+- Latest job: id=72 status=`completed` finished=2026-12-24T01:57:28.773285+00:00
 
 ## Integrity
 
@@ -28,11 +28,11 @@
 
 | Candidate | Symbol | Days | Fills | Total return | vs BAH | Status |
 |---|---|---:|---:|---:|---:|---|
-| atr_breakout_ETH-USD | ETH-USD | 62 | 2 | -9.96% | N/A | `INSUFFICIENT_EVIDENCE` |
-| bollinger_reversion_AMZN | AMZN | 42 | 2 | 16.47% | N/A | `INSUFFICIENT_EVIDENCE` |
-| dual_sma_SHY | SHY | 42 | 1 | -0.55% | N/A | `INSUFFICIENT_EVIDENCE` |
-| tsmom_NVDA | NVDA | 42 | 4 | -8.32% | N/A | `INSUFFICIENT_EVIDENCE` |
-| zscore_reversion_META | META | 42 | 4 | 2.85% | N/A | `INSUFFICIENT_EVIDENCE` |
+| atr_breakout_ETH-USD | ETH-USD | 63 | 2 | -9.96% | N/A | `INSUFFICIENT_EVIDENCE` |
+| bollinger_reversion_AMZN | AMZN | 43 | 2 | 16.47% | N/A | `INSUFFICIENT_EVIDENCE` |
+| dual_sma_SHY | SHY | 43 | 1 | -0.53% | N/A | `INSUFFICIENT_EVIDENCE` |
+| tsmom_NVDA | NVDA | 43 | 4 | -8.32% | N/A | `INSUFFICIENT_EVIDENCE` |
+| zscore_reversion_META | META | 43 | 4 | 2.85% | N/A | `INSUFFICIENT_EVIDENCE` |
 
 ## Warnings / data notes
 
