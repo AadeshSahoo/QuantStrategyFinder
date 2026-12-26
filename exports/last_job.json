@@ -5,11 +5,11 @@
     {
       "candidate_id": "atr_breakout_ETH-USD",
       "symbol": "ETH-USD",
-      "new_sessions_processed": 65,
+      "new_sessions_processed": 66,
       "fills": 0,
       "cost_notes": "crypto: commission_pct=0.001, spread_bps=5.0, slippage_bps=10.0, min_notional=5.0",
       "data_end": "2026-12-26",
-      "data_hash": "0934646910d312d5935fc54759cb4be4e72b2004e4c0024c0b05a53f823b171d"
+      "data_hash": "431da9299dc9c26280c33f557d9e6e83c17b405935735f380c7e963eb7c166d9"
     },
     {
       "candidate_id": "bollinger_reversion_AMZN",
@@ -27,7 +27,7 @@
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
       "data_end": "2026-12-24",
-      "data_hash": "748272f11683881fac8e200780f45e574a5a2d4ac2213a2b00bb9938135427b9"
+      "data_hash": "f2b589683f56e438f87b370e2de887bcfb6046a0271fabc6a6b6cc9f6562e8d9"
     },
     {
       "candidate_id": "tsmom_NVDA",
@@ -36,7 +36,7 @@
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
       "data_end": "2026-12-24",
-      "data_hash": "8641e0c2d07c197cb3f83cfd2cd4cd980c6e86ddbeabb652bd06f83f19da6f3d"
+      "data_hash": "6c85c038700349441ced0c673e4048a7ddf84cfe1a6be1d42c25d0b04db18f74"
     },
     {
       "candidate_id": "zscore_reversion_META",
@@ -45,7 +45,7 @@
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
       "data_end": "2026-12-24",
-      "data_hash": "0705e12cfa31e2fc7b7b00e2b7bcff3db1679bd29adf47eaa2d69c819c18354b"
+      "data_hash": "af1f5144e86abacb837f3a10eb1b5a1544a24b8452736feb758deef4fa407343"
     }
   ],
   "warnings": [],
@@ -58,7 +58,7 @@
     "forward_start_date": "2026-10-22",
     "message": "No candidate is labeled STATISTICALLY VALIDATED on this forward sample. "
   },
-  "job_id": 74,
+  "job_id": 75,
   "db_path": "data/phase3/paper_trading.sqlite",
   "scheduler_note": "Paper job completed. Durable ledger lives on git branch `phase3-ledger`. Official ACTIVE forward testing requires the CI schedule (.github/workflows/phase3-paper.yml or .depot/workflows/phase3-paper.yml) to run on a connected provider \u2014 see docs/phase3-scheduler.md and /cursor/stores/self/docs/phase3-activation.md."
 }
