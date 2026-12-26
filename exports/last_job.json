@@ -5,47 +5,47 @@
     {
       "candidate_id": "atr_breakout_ETH-USD",
       "symbol": "ETH-USD",
-      "new_sessions_processed": 64,
+      "new_sessions_processed": 65,
       "fills": 0,
       "cost_notes": "crypto: commission_pct=0.001, spread_bps=5.0, slippage_bps=10.0, min_notional=5.0",
-      "data_end": "2026-12-25",
-      "data_hash": "f30053e994732bece909f6763378633c1aab5294319fa7f57dc663f06baed711"
+      "data_end": "2026-12-26",
+      "data_hash": "0934646910d312d5935fc54759cb4be4e72b2004e4c0024c0b05a53f823b171d"
     },
     {
       "candidate_id": "bollinger_reversion_AMZN",
       "symbol": "AMZN",
-      "new_sessions_processed": 44,
+      "new_sessions_processed": 45,
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
-      "data_end": "2026-12-23",
-      "data_hash": "987296debded96eda81f51fd3127972f013fd8752bdc0a398732f08356dddfe1"
+      "data_end": "2026-12-24",
+      "data_hash": "f5dd418b65432dc570b405dfebc07ce27032fdf38f77e33fe3d7033dbd500330"
     },
     {
       "candidate_id": "dual_sma_SHY",
       "symbol": "SHY",
-      "new_sessions_processed": 44,
+      "new_sessions_processed": 45,
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
-      "data_end": "2026-12-23",
-      "data_hash": "92d070c48038dd6b9a7743820f9804ed2dafaf352cde1a685ce81618213d3176"
+      "data_end": "2026-12-24",
+      "data_hash": "748272f11683881fac8e200780f45e574a5a2d4ac2213a2b00bb9938135427b9"
     },
     {
       "candidate_id": "tsmom_NVDA",
       "symbol": "NVDA",
-      "new_sessions_processed": 44,
+      "new_sessions_processed": 45,
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
-      "data_end": "2026-12-23",
-      "data_hash": "f20ce83db405c4ac5b71cc75ff34f903f63d2c712af11a7e3de2401722842681"
+      "data_end": "2026-12-24",
+      "data_hash": "8641e0c2d07c197cb3f83cfd2cd4cd980c6e86ddbeabb652bd06f83f19da6f3d"
     },
     {
       "candidate_id": "zscore_reversion_META",
       "symbol": "META",
-      "new_sessions_processed": 44,
+      "new_sessions_processed": 45,
       "fills": 0,
       "cost_notes": "equity_etf: commission_pct=0.0005, spread_bps=2.0, slippage_bps=5.0, min_notional=1.0",
-      "data_end": "2026-12-23",
-      "data_hash": "4202c8c275e5b851d2953b84ea9621121c74011708f23a032462da7a64e3458b"
+      "data_end": "2026-12-24",
+      "data_hash": "0705e12cfa31e2fc7b7b00e2b7bcff3db1679bd29adf47eaa2d69c819c18354b"
     }
   ],
   "warnings": [],
@@ -58,7 +58,7 @@
     "forward_start_date": "2026-10-22",
     "message": "No candidate is labeled STATISTICALLY VALIDATED on this forward sample. "
   },
-  "job_id": 73,
+  "job_id": 74,
   "db_path": "data/phase3/paper_trading.sqlite",
   "scheduler_note": "Paper job completed. Durable ledger lives on git branch `phase3-ledger`. Official ACTIVE forward testing requires the CI schedule (.github/workflows/phase3-paper.yml or .depot/workflows/phase3-paper.yml) to run on a connected provider \u2014 see docs/phase3-scheduler.md and /cursor/stores/self/docs/phase3-activation.md."
 }
