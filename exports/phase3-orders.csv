@@ -262,4 +262,9 @@ id,candidate_id,order_key,signal_date,exec_date,side,target_weight,status,reason
 263,tsmom_NVDA,tsmom_NVDA|2026-12-30|rebalance,2026-12-29,2026-12-30,none,0.0,skipped,below_min_notional
 264,zscore_reversion_META,zscore_reversion_META|2026-12-30|rebalance,2026-12-29,2026-12-30,none,0.0,skipped,below_min_notional
 255,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2026-12-31|rebalance,2026-12-29,2026-12-31,none,0.0,skipped,below_min_notional
+266,bollinger_reversion_AMZN,bollinger_reversion_AMZN|2026-12-31|rebalance,2026-12-30,2026-12-31,none,0.0,skipped,below_min_notional
+267,dual_sma_SHY,dual_sma_SHY|2026-12-31|rebalance,2026-12-30,2026-12-31,none,1.0,skipped,below_min_notional
+268,tsmom_NVDA,tsmom_NVDA|2026-12-31|rebalance,2026-12-30,2026-12-31,none,0.0,skipped,below_min_notional
+269,zscore_reversion_META,zscore_reversion_META|2026-12-31|rebalance,2026-12-30,2026-12-31,none,0.0,skipped,below_min_notional
 260,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2027-01-01|rebalance,2026-12-30,2027-01-01,none,0.0,skipped,below_min_notional
+265,atr_breakout_ETH-USD,atr_breakout_ETH-USD|2027-01-02|rebalance,2026-12-31,2027-01-02,none,0.0,skipped,below_min_notional
